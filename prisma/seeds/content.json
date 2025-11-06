@@ -1,0 +1,793 @@
+{
+  "skills": [
+    {
+      "slug": "alphabet-greetings",
+      "title": "Alphabet & Greetings",
+      "order": 1,
+      "crownReq": 3,
+      "lessons": [
+        {
+          "order": 1,
+          "title": "Basic Greetings",
+          "items": [
+            {
+              "vi": "xin chào",
+              "en": "hello",
+              "phonetic": "sin chào",
+              "audio": "/audio/xin-chao.mp3",
+              "hints": ["'xin' means polite/please", "'chào' means greet"],
+              "tags": ["greeting", "tone-ao"],
+              "type": "phrase"
+            },
+            {
+              "vi": "tôi",
+              "en": "I/me",
+              "phonetic": "toy",
+              "audio": "/audio/toi.mp3",
+              "hints": ["First person pronoun"],
+              "tags": ["pronoun", "basic"],
+              "type": "word"
+            },
+            {
+              "vi": "bạn",
+              "en": "you",
+              "phonetic": "ban",
+              "audio": "/audio/ban.mp3",
+              "hints": ["Informal 'you' for friends"],
+              "tags": ["pronoun", "basic"],
+              "type": "word"
+            },
+            {
+              "vi": "vâng",
+              "en": "yes (polite)",
+              "phonetic": "vung",
+              "audio": "/audio/vang.mp3",
+              "hints": ["Polite affirmative", "Note the circumflex on 'â'"],
+              "tags": ["affirmation", "tone-au"],
+              "type": "word"
+            },
+            {
+              "vi": "không",
+              "en": "no/not",
+              "phonetic": "khome",
+              "audio": "/audio/khong.mp3",
+              "hints": ["Negative particle"],
+              "tags": ["negation", "basic"],
+              "type": "word"
+            },
+            {
+              "vi": "cảm ơn",
+              "en": "thank you",
+              "phonetic": "gam un",
+              "audio": "/audio/cam-on.mp3",
+              "hints": ["'cảm' has falling tone (hook above)", "'ơn' has no tone"],
+              "tags": ["greeting", "tone-ar"],
+              "type": "phrase"
+            },
+            {
+              "vi": "tạm biệt",
+              "en": "goodbye",
+              "phonetic": "tam biet",
+              "audio": "/audio/tam-biet.mp3",
+              "hints": ["'tạm' has heavy tone (dot below)", "'biệt' has falling tone"],
+              "tags": ["greeting", "tone-as"],
+              "type": "phrase"
+            },
+            {
+              "vi": "Xin chào, tôi là An.",
+              "en": "Hello, I am An.",
+              "phonetic": "sin chào, toy là an",
+              "audio": "/audio/xin-chao-toi-la-an.mp3",
+              "hints": ["'là' means 'to be'", "Basic self-introduction"],
+              "tags": ["greeting", "sentence"],
+              "type": "sentence"
+            },
+            {
+              "vi": "Bạn khỏe không?",
+              "en": "How are you?",
+              "phonetic": "ban khwe khome?",
+              "audio": "/audio/ban-khoe-khong.mp3",
+              "hints": ["'khỏe' means healthy/well", "Question ends with 'không'"],
+              "tags": ["greeting", "question"],
+              "type": "sentence"
+            },
+            {
+              "vi": "Tôi khỏe, cảm ơn.",
+              "en": "I'm well, thank you.",
+              "phonetic": "toy khwe, gam un",
+              "audio": "/audio/toi-khoe-cam-on.mp3",
+              "hints": ["Standard response to 'how are you'"],
+              "tags": ["greeting", "sentence"],
+              "type": "sentence"
+            }
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Numbers & Days",
+          "items": [
+            {
+              "vi": "một",
+              "en": "one",
+              "phonetic": "mot",
+              "audio": "/audio/mot.mp3",
+              "hints": ["Number 1"],
+              "tags": ["number", "basic"],
+              "type": "word"
+            },
+            {
+              "vi": "hai",
+              "en": "two",
+              "phonetic": "hai",
+              "audio": "/audio/hai.mp3",
+              "hints": ["Number 2"],
+              "tags": ["number", "basic"],
+              "type": "word"
+            },
+            {
+              "vi": "ba",
+              "en": "three",
+              "phonetic": "ba",
+              "audio": "/audio/ba.mp3",
+              "hints": ["Number 3"],
+              "tags": ["number", "basic"],
+              "type": "word"
+            },
+            {
+              "vi": "bốn",
+              "en": "four",
+              "phonetic": "bon",
+              "audio": "/audio/bon.mp3",
+              "hints": ["Number 4", "Note the accent on 'ố'"],
+              "tags": ["number", "tone-os"],
+              "type": "word"
+            },
+            {
+              "vi": "năm",
+              "en": "five",
+              "phonetic": "nam",
+              "audio": "/audio/nam.mp3",
+              "hints": ["Number 5"],
+              "tags": ["number", "basic"],
+              "type": "word"
+            },
+            {
+              "vi": "sáu",
+              "en": "six",
+              "phonetic": "sow",
+              "audio": "/audio/sau.mp3",
+              "hints": ["Number 6", "Rising tone (acute accent)"],
+              "tags": ["number", "tone-as"],
+              "type": "word"
+            },
+            {
+              "vi": "bảy",
+              "en": "seven",
+              "phonetic": "bay",
+              "audio": "/audio/bay.mp3",
+              "hints": ["Number 7", "Hook above tone"],
+              "tags": ["number", "tone-ar"],
+              "type": "word"
+            },
+            {
+              "vi": "tám",
+              "en": "eight",
+              "phonetic": "tam",
+              "audio": "/audio/tam.mp3",
+              "hints": ["Number 8", "Rising tone"],
+              "tags": ["number", "tone-as"],
+              "type": "word"
+            },
+            {
+              "vi": "chín",
+              "en": "nine",
+              "phonetic": "chin",
+              "audio": "/audio/chin.mp3",
+              "hints": ["Number 9", "Rising tone"],
+              "tags": ["number", "tone-as"],
+              "type": "word"
+            },
+            {
+              "vi": "mười",
+              "en": "ten",
+              "phonetic": "moo-oy",
+              "audio": "/audio/muoi.mp3",
+              "hints": ["Number 10", "'ươ' is a special vowel combination"],
+              "tags": ["number", "basic"],
+              "type": "word"
+            },
+            {
+              "vi": "hôm nay",
+              "en": "today",
+              "phonetic": "hom nay",
+              "audio": "/audio/hom-nay.mp3",
+              "hints": ["'hôm' has circumflex, 'nay' means 'this'"],
+              "tags": ["time", "basic"],
+              "type": "phrase"
+            },
+            {
+              "vi": "ngày mai",
+              "en": "tomorrow",
+              "phonetic": "ngay my",
+              "audio": "/audio/ngay-mai.mp3",
+              "hints": ["'ngày' means day", "'mai' means tomorrow/future"],
+              "tags": ["time", "basic"],
+              "type": "phrase"
+            },
+            {
+              "vi": "hôm qua",
+              "en": "yesterday",
+              "phonetic": "hom qwa",
+              "audio": "/audio/hom-qua.mp3",
+              "hints": ["'qua' means past/over"],
+              "tags": ["time", "basic"],
+              "type": "phrase"
+            }
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Tone Practice",
+          "items": [
+            {
+              "vi": "ma",
+              "en": "ghost/but",
+              "phonetic": "ma",
+              "audio": "/audio/ma.mp3",
+              "hints": ["No tone mark = level tone"],
+              "tags": ["tone-practice", "minimal-pair"],
+              "type": "word"
+            },
+            {
+              "vi": "má",
+              "en": "mother/cheek",
+              "phonetic": "má",
+              "audio": "/audio/ma-acute.mp3",
+              "hints": ["Acute accent = rising tone (sắc)"],
+              "tags": ["tone-practice", "minimal-pair", "tone-as"],
+              "type": "word"
+            },
+            {
+              "vi": "mà",
+              "en": "but/which",
+              "phonetic": "mà",
+              "audio": "/audio/ma-grave.mp3",
+              "hints": ["Grave accent = falling tone (huyền)"],
+              "tags": ["tone-practice", "minimal-pair", "tone-af"],
+              "type": "word"
+            },
+            {
+              "vi": "mả",
+              "en": "tomb/grave",
+              "phonetic": "mả",
+              "audio": "/audio/ma-hook.mp3",
+              "hints": ["Hook above = asking tone (hỏi)"],
+              "tags": ["tone-practice", "minimal-pair", "tone-ar"],
+              "type": "word"
+            },
+            {
+              "vi": "mã",
+              "en": "code/horse",
+              "phonetic": "mã",
+              "audio": "/audio/ma-tilde.mp3",
+              "hints": ["Tilde = tumbling tone (ngã)"],
+              "tags": ["tone-practice", "minimal-pair", "tone-ax"],
+              "type": "word"
+            },
+            {
+              "vi": "mạ",
+              "en": "rice seedling",
+              "phonetic": "mạ",
+              "audio": "/audio/ma-dot.mp3",
+              "hints": ["Dot below = heavy tone (nặng)"],
+              "tags": ["tone-practice", "minimal-pair", "tone-aj"],
+              "type": "word"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "family-food",
+      "title": "Family & Food",
+      "order": 2,
+      "crownReq": 3,
+      "lessons": [
+        {
+          "order": 1,
+          "title": "Family Members",
+          "items": [
+            {
+              "vi": "gia đình",
+              "en": "family",
+              "phonetic": "za dinh",
+              "audio": "/audio/gia-dinh.mp3",
+              "hints": ["'gia' = family/household", "'đình' = family"],
+              "tags": ["family", "basic"],
+              "type": "phrase"
+            },
+            {
+              "vi": "mẹ",
+              "en": "mother",
+              "phonetic": "me",
+              "audio": "/audio/me.mp3",
+              "hints": ["Hook above tone"],
+              "tags": ["family", "tone-ar"],
+              "type": "word"
+            },
+            {
+              "vi": "bố",
+              "en": "father",
+              "phonetic": "bo",
+              "audio": "/audio/bo.mp3",
+              "hints": ["Circumflex on 'ô', rising tone"],
+              "tags": ["family", "tone-os"],
+              "type": "word"
+            },
+            {
+              "vi": "anh",
+              "en": "older brother",
+              "phonetic": "aing",
+              "audio": "/audio/anh.mp3",
+              "hints": ["Also used as 'you' for older male"],
+              "tags": ["family", "pronoun"],
+              "type": "word"
+            },
+            {
+              "vi": "chị",
+              "en": "older sister",
+              "phonetic": "chi",
+              "audio": "/audio/chi.mp3",
+              "hints": ["Also used as 'you' for older female"],
+              "tags": ["family", "pronoun"],
+              "type": "word"
+            },
+            {
+              "vi": "em",
+              "en": "younger sibling",
+              "phonetic": "em",
+              "audio": "/audio/em.mp3",
+              "hints": ["Gender-neutral for younger person"],
+              "tags": ["family", "pronoun"],
+              "type": "word"
+            },
+            {
+              "vi": "con",
+              "en": "child",
+              "phonetic": "gon",
+              "audio": "/audio/con.mp3",
+              "hints": ["Also a classifier for animals"],
+              "tags": ["family", "basic"],
+              "type": "word"
+            },
+            {
+              "vi": "Đây là gia đình tôi.",
+              "en": "This is my family.",
+              "phonetic": "day là za dinh toy",
+              "audio": "/audio/day-la-gia-dinh-toi.mp3",
+              "hints": ["'đây' means 'this/here'"],
+              "tags": ["family", "sentence"],
+              "type": "sentence"
+            },
+            {
+              "vi": "Mẹ tôi là giáo viên.",
+              "en": "My mother is a teacher.",
+              "phonetic": "me toy là záo viên",
+              "audio": "/audio/me-toi-la-giao-vien.mp3",
+              "hints": ["'giáo viên' = teacher"],
+              "tags": ["family", "profession", "sentence"],
+              "type": "sentence"
+            }
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Food & Drinks",
+          "items": [
+            {
+              "vi": "cơm",
+              "en": "rice/meal",
+              "phonetic": "gum",
+              "audio": "/audio/com.mp3",
+              "hints": ["'ơ' is a special vowel", "Staple food"],
+              "tags": ["food", "basic"],
+              "type": "word"
+            },
+            {
+              "vi": "phở",
+              "en": "pho (noodle soup)",
+              "phonetic": "fuh",
+              "audio": "/audio/pho.mp3",
+              "hints": ["Famous Vietnamese dish", "'ở' has hook tone"],
+              "tags": ["food", "tone-or"],
+              "type": "word"
+            },
+            {
+              "vi": "bánh mì",
+              "en": "bread/banh mi",
+              "phonetic": "báing mì",
+              "audio": "/audio/banh-mi.mp3",
+              "hints": ["'bánh' = cake/bread", "'mì' = wheat/noodles"],
+              "tags": ["food", "basic"],
+              "type": "phrase"
+            },
+            {
+              "vi": "cà phê",
+              "en": "coffee",
+              "phonetic": "ga fe",
+              "audio": "/audio/ca-phe.mp3",
+              "hints": ["Borrowed from French 'café'"],
+              "tags": ["drink", "basic"],
+              "type": "phrase"
+            },
+            {
+              "vi": "nước",
+              "en": "water",
+              "phonetic": "noo-uk",
+              "audio": "/audio/nuoc.mp3",
+              "hints": ["'ươ' special vowel, rising tone"],
+              "tags": ["drink", "basic", "tone-os"],
+              "type": "word"
+            },
+            {
+              "vi": "trà",
+              "en": "tea",
+              "phonetic": "cha",
+              "audio": "/audio/tra.mp3",
+              "hints": ["Falling tone"],
+              "tags": ["drink", "tone-af"],
+              "type": "word"
+            },
+            {
+              "vi": "thịt",
+              "en": "meat",
+              "phonetic": "tit",
+              "audio": "/audio/thit.mp3",
+              "hints": ["Heavy tone (dot below)"],
+              "tags": ["food", "tone-aj"],
+              "type": "word"
+            },
+            {
+              "vi": "rau",
+              "en": "vegetable",
+              "phonetic": "zow",
+              "audio": "/audio/rau.mp3",
+              "hints": ["No tone mark"],
+              "tags": ["food", "basic"],
+              "type": "word"
+            },
+            {
+              "vi": "trái cây",
+              "en": "fruit",
+              "phonetic": "chai gay",
+              "audio": "/audio/trai-cay.mp3",
+              "hints": ["'trái' = fruit/left", "'cây' = tree"],
+              "tags": ["food", "basic"],
+              "type": "phrase"
+            },
+            {
+              "vi": "Tôi muốn ăn phở.",
+              "en": "I want to eat pho.",
+              "phonetic": "toy mwon an fuh",
+              "audio": "/audio/toi-muon-an-pho.mp3",
+              "hints": ["'muốn' = want", "'ăn' = eat"],
+              "tags": ["food", "sentence"],
+              "type": "sentence"
+            }
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Classifiers",
+          "items": [
+            {
+              "vi": "cái",
+              "en": "classifier (general)",
+              "phonetic": "gai",
+              "audio": "/audio/cai.mp3",
+              "hints": ["Most common classifier for inanimate objects"],
+              "tags": ["classifier", "basic"],
+              "type": "word"
+            },
+            {
+              "vi": "con",
+              "en": "classifier (animals)",
+              "phonetic": "gon",
+              "audio": "/audio/con.mp3",
+              "hints": ["For animals and some objects"],
+              "tags": ["classifier", "basic"],
+              "type": "word"
+            },
+            {
+              "vi": "chiếc",
+              "en": "classifier (vehicles)",
+              "phonetic": "chiek",
+              "audio": "/audio/chiec.mp3",
+              "hints": ["For vehicles, machines, one of a pair"],
+              "tags": ["classifier", "tone-as"],
+              "type": "word"
+            },
+            {
+              "vi": "một cái bàn",
+              "en": "a table",
+              "phonetic": "mot gai ban",
+              "audio": "/audio/mot-cai-ban.mp3",
+              "hints": ["Classifier pattern: number + classifier + noun"],
+              "tags": ["classifier", "sentence"],
+              "type": "phrase"
+            },
+            {
+              "vi": "hai con mèo",
+              "en": "two cats",
+              "phonetic": "hai gon meo",
+              "audio": "/audio/hai-con-meo.mp3",
+              "hints": ["'mèo' = cat, uses 'con' classifier"],
+              "tags": ["classifier", "sentence"],
+              "type": "phrase"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "directions-time",
+      "title": "Directions & Time",
+      "order": 3,
+      "crownReq": 3,
+      "lessons": [
+        {
+          "order": 1,
+          "title": "Directions",
+          "items": [
+            {
+              "vi": "trái",
+              "en": "left",
+              "phonetic": "chai",
+              "audio": "/audio/trai.mp3",
+              "hints": ["Rising tone"],
+              "tags": ["direction", "tone-as"],
+              "type": "word"
+            },
+            {
+              "vi": "phải",
+              "en": "right",
+              "phonetic": "fai",
+              "audio": "/audio/phai.mp3",
+              "hints": ["Heavy tone (dot below)"],
+              "tags": ["direction", "tone-aj"],
+              "type": "word"
+            },
+            {
+              "vi": "thẳng",
+              "en": "straight",
+              "phonetic": "tang",
+              "audio": "/audio/thang.mp3",
+              "hints": ["Hook above tone"],
+              "tags": ["direction", "tone-ar"],
+              "type": "word"
+            },
+            {
+              "vi": "đi",
+              "en": "to go",
+              "phonetic": "di",
+              "audio": "/audio/di.mp3",
+              "hints": ["Basic verb of motion"],
+              "tags": ["verb", "basic"],
+              "type": "word"
+            },
+            {
+              "vi": "đến",
+              "en": "to arrive/to",
+              "phonetic": "den",
+              "audio": "/audio/den.mp3",
+              "hints": ["Shows direction or arrival"],
+              "tags": ["verb", "basic"],
+              "type": "word"
+            },
+            {
+              "vi": "ở",
+              "en": "at/in/to be at",
+              "phonetic": "uh",
+              "audio": "/audio/o.mp3",
+              "hints": ["Location marker", "Hook above tone"],
+              "tags": ["preposition", "tone-or"],
+              "type": "word"
+            },
+            {
+              "vi": "đâu",
+              "en": "where",
+              "phonetic": "dow",
+              "audio": "/audio/dau.mp3",
+              "hints": ["Question word for location"],
+              "tags": ["question", "basic"],
+              "type": "word"
+            },
+            {
+              "vi": "Đi thẳng.",
+              "en": "Go straight.",
+              "phonetic": "di tang",
+              "audio": "/audio/di-thang.mp3",
+              "hints": ["Simple direction command"],
+              "tags": ["direction", "sentence"],
+              "type": "sentence"
+            },
+            {
+              "vi": "Rẽ trái.",
+              "en": "Turn left.",
+              "phonetic": "ze chai",
+              "audio": "/audio/re-trai.mp3",
+              "hints": ["'rẽ' = turn"],
+              "tags": ["direction", "sentence"],
+              "type": "sentence"
+            },
+            {
+              "vi": "Bạn ở đâu?",
+              "en": "Where are you?",
+              "phonetic": "ban uh dow?",
+              "audio": "/audio/ban-o-dau.mp3",
+              "hints": ["Question about location"],
+              "tags": ["question", "sentence"],
+              "type": "sentence"
+            }
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Time Expressions",
+          "items": [
+            {
+              "vi": "giờ",
+              "en": "hour/o'clock",
+              "phonetic": "zur",
+              "audio": "/audio/gio.mp3",
+              "hints": ["Time unit", "Falling tone on 'ờ'"],
+              "tags": ["time", "basic"],
+              "type": "word"
+            },
+            {
+              "vi": "phút",
+              "en": "minute",
+              "phonetic": "foot",
+              "audio": "/audio/phut.mp3",
+              "hints": ["Time unit", "Rising tone"],
+              "tags": ["time", "tone-as"],
+              "type": "word"
+            },
+            {
+              "vi": "mấy",
+              "en": "how many/what",
+              "phonetic": "may",
+              "audio": "/audio/may.mp3",
+              "hints": ["Question word for small numbers"],
+              "tags": ["question", "basic"],
+              "type": "word"
+            },
+            {
+              "vi": "lúc",
+              "en": "at (time)",
+              "phonetic": "look",
+              "audio": "/audio/luc.mp3",
+              "hints": ["Time marker", "Rising tone"],
+              "tags": ["time", "tone-as"],
+              "type": "word"
+            },
+            {
+              "vi": "Mấy giờ?",
+              "en": "What time?",
+              "phonetic": "may zur?",
+              "audio": "/audio/may-gio.mp3",
+              "hints": ["Question about time"],
+              "tags": ["time", "question"],
+              "type": "phrase"
+            },
+            {
+              "vi": "bây giờ",
+              "en": "now",
+              "phonetic": "bay zur",
+              "audio": "/audio/bay-gio.mp3",
+              "hints": ["'bây' = this/current"],
+              "tags": ["time", "basic"],
+              "type": "phrase"
+            },
+            {
+              "vi": "sáng",
+              "en": "morning",
+              "phonetic": "sang",
+              "audio": "/audio/sang.mp3",
+              "hints": ["Rising tone", "Also means 'bright'"],
+              "tags": ["time", "tone-as"],
+              "type": "word"
+            },
+            {
+              "vi": "chiều",
+              "en": "afternoon",
+              "phonetic": "chee-oo",
+              "audio": "/audio/chieu.mp3",
+              "hints": ["Falling tone"],
+              "tags": ["time", "basic"],
+              "type": "word"
+            },
+            {
+              "vi": "tối",
+              "en": "evening/night",
+              "phonetic": "toy",
+              "audio": "/audio/toi-evening.mp3",
+              "hints": ["Rising tone", "Different from 'tôi' (I)"],
+              "tags": ["time", "tone-os"],
+              "type": "word"
+            },
+            {
+              "vi": "Bây giờ là năm giờ.",
+              "en": "It's five o'clock now.",
+              "phonetic": "bay zur là nam zur",
+              "audio": "/audio/bay-gio-la-nam-gio.mp3",
+              "hints": ["'là' = is", "Time statement pattern"],
+              "tags": ["time", "sentence"],
+              "type": "sentence"
+            }
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Transportation",
+          "items": [
+            {
+              "vi": "xe",
+              "en": "vehicle",
+              "phonetic": "se",
+              "audio": "/audio/xe.mp3",
+              "hints": ["General word for vehicle"],
+              "tags": ["transport", "basic"],
+              "type": "word"
+            },
+            {
+              "vi": "xe buýt",
+              "en": "bus",
+              "phonetic": "se bweet",
+              "audio": "/audio/xe-buyt.mp3",
+              "hints": ["'buýt' from English 'bus'"],
+              "tags": ["transport", "basic"],
+              "type": "phrase"
+            },
+            {
+              "vi": "xe máy",
+              "en": "motorbike",
+              "phonetic": "se may",
+              "audio": "/audio/xe-may.mp3",
+              "hints": ["Very common in Vietnam"],
+              "tags": ["transport", "basic"],
+              "type": "phrase"
+            },
+            {
+              "vi": "ô tô",
+              "en": "car",
+              "phonetic": "oh toh",
+              "audio": "/audio/o-to.mp3",
+              "hints": ["From French 'auto'"],
+              "tags": ["transport", "basic"],
+              "type": "phrase"
+            },
+            {
+              "vi": "bằng",
+              "en": "by (means of)",
+              "phonetic": "bang",
+              "audio": "/audio/bang.mp3",
+              "hints": ["Shows method of transportation"],
+              "tags": ["preposition", "basic"],
+              "type": "word"
+            },
+            {
+              "vi": "Tôi đi bằng xe buýt.",
+              "en": "I go by bus.",
+              "phonetic": "toy di bang se bweet",
+              "audio": "/audio/toi-di-bang-xe-buyt.mp3",
+              "hints": ["Pattern: subject + đi + bằng + vehicle"],
+              "tags": ["transport", "sentence"],
+              "type": "sentence"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

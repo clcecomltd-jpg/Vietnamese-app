@@ -1,0 +1,71 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id         String     @id @default(cuid())
+  email      String     @unique
+  createdAt  DateTime   @default(now())
+  // profile
+  streakDays Int        @default(0)
+  xp         Int        @default(0)
+  dailyGoal  Int        @default(20) // XP
+  hearts     Int        @default(5)
+  Progress   Progress[]
+  Card       Card[]
+}
+
+model Skill {
+  id       String   @id @default(cuid())
+  slug     String   @unique
+  title    String
+  order    Int
+  crownReq Int      @default(3)
+  Lessons  Lesson[]
+}
+
+model Lesson {
+  id       String     @id @default(cuid())
+  skillId  String
+  order    Int
+  title    String
+  items    String     // JSON array of exercise items for the runner
+  Skill    Skill      @relation(fields: [skillId], references: [id], onDelete: Cascade)
+  Progress Progress[]
+}
+
+model Progress {
+  id       String    @id @default(cuid())
+  userId   String
+  lessonId String
+  crown    Int       @default(0)
+  xp       Int       @default(0)
+  lastDone DateTime?
+  User     User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  Lesson   Lesson    @relation(fields: [lessonId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, lessonId])
+}
+
+model Card {
+  id       String   @id @default(cuid())
+  userId   String
+  // atomic review item (a word/phrase)
+  vi       String
+  en       String
+  phonetic String?
+  tags     String?
+  ease     Float    @default(2.5) // SM-2-esque
+  interval Int      @default(0) // days
+  due      DateTime @default(now())
+  lapses   Int      @default(0)
+  User     User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
