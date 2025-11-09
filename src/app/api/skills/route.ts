@@ -28,14 +28,14 @@ export async function GET(request: NextRequest) {
 
     // Create a map of lesson ID to progress
     const progressMap = new Map(
-      progress.map((p) => [p.lessonId, p])
+      progress.map((p: any) => [p.lessonId, p])
     );
 
     // Combine skills with user progress
-    const skillsWithProgress = skills.map((skill) => ({
+    const skillsWithProgress = skills.map((skill: any) => ({
       ...skill,
-      Lessons: skill.Lessons.map((lesson) => {
-        const lessonProgress = progressMap.get(lesson.id);
+      Lessons: skill.Lessons.map((lesson: any) => {
+        const lessonProgress: any = progressMap.get(lesson.id);
         return {
           ...lesson,
           progress: lessonProgress

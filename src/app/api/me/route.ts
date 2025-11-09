@@ -30,10 +30,10 @@ export async function GET(request: NextRequest) {
     today.setHours(0, 0, 0, 0);
 
     const todayProgress = user.Progress.filter(
-      (p) => p.lastDone && new Date(p.lastDone) >= today
+      (p: any) => p.lastDone && new Date(p.lastDone) >= today
     );
 
-    const todayXP = todayProgress.reduce((sum, p) => sum + p.xp, 0);
+    const todayXP = todayProgress.reduce((sum: number, p: any) => sum + p.xp, 0);
     const todayLessons = todayProgress.length;
 
     // Get review count for today

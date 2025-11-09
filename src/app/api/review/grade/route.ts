@@ -35,10 +35,10 @@ export async function POST(request: NextRequest) {
     }
 
     // Calculate next review
-    const cardWithDate: Card = {
+    const cardWithDate = {
       ...card,
       due: new Date(card.due),
-    };
+    } as Card;
     const update = calculateNextReview(cardWithDate, grade as SRSGrade);
 
     // Update the card
@@ -73,7 +73,7 @@ export async function POST(request: NextRequest) {
   } catch (error) {
     console.error('Error grading review:', error);
     if (error instanceof z.ZodError) {
-      return NextResponse.json({ error: 'Invalid request', details: error.errors }, { status: 400 });
+      return NextResponse.json({ error: 'Invalid request', details: error.issues }, { status: 400 });
     }
     return NextResponse.json({ error: 'Internal server error' }, { status: 500 });
   }

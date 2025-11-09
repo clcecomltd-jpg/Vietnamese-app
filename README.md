@@ -4,12 +4,20 @@ A Duolingo-style Vietnamese learning web application built with Next.js, featuri
 
 ## Features
 
+### Language Learning
 - 🎯 **Interactive Lessons**: Multiple exercise types (MCQ, translation, listening, reorder)
 - 🧠 **Spaced Repetition System**: SM-2 algorithm for optimal vocabulary retention
 - 🎮 **Gamification**: XP, streaks, hearts, crowns, and daily goals
 - 🔊 **Text-to-Speech**: Web Speech API for Vietnamese pronunciation
 - 📱 **Responsive Design**: Mobile-first, accessible UI
 - 🌐 **Beginner to Intermediate**: 3 units covering alphabet, family, food, directions, and time
+
+### Network Traffic Monitor
+- 🌐 **Real-Time Packet Capture**: Live network traffic monitoring using Wireshark/tshark
+- 📊 **Interactive Dashboard**: Comprehensive visualizations with charts and statistics
+- 🔍 **Advanced Filtering**: BPF filter support and search capabilities
+- 📈 **Traffic Analysis**: Protocol distribution, bandwidth tracking, top talkers
+- ⚡ **Live Updates**: Real-time packet streaming via Server-Sent Events
 
 ## Tech Stack
 
@@ -86,6 +94,7 @@ npm run dev
 
 - [ARCHITECTURE.md](./ARCHITECTURE.md) - System architecture
 - [CONTENT_GUIDE.md](./CONTENT_GUIDE.md) - Adding new content
+- [NETWORK_MONITOR.md](./NETWORK_MONITOR.md) - Network traffic monitoring guide
 
 ## License
 

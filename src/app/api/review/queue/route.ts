@@ -19,7 +19,7 @@ export async function GET(request: NextRequest) {
     });
 
     // Convert to Card type and filter due cards
-    const cards: Card[] = allCards.map(card => ({
+    const cards: Card[] = allCards.map((card: any) => ({
       ...card,
       due: new Date(card.due),
     }));
